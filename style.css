@@ -1,0 +1,166 @@
+:root {
+    --azul-claro: #dceeff;
+    --azul-escuro: #002b5b;
+    --azul-intermediario: #0077cc;
+    --branco: #fff;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
+    line-height: 1.6;
+  }
+  
+  header {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .hero {
+    background: linear-gradient(to right, var(--azul-escuro), var(--azul-intermediario));
+    color: var(--branco);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+  
+  .produtos-destaque {
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .produtos_segundalinha{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .produto {
+    background-color: var(--branco);
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .produto img {
+    width: 50%;
+    height: auto;
+    border-radius: 4px;
+  }
+  
+  footer {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  
+
+  .lirosproduto{
+    width: 30%;
+    padding-left: 20px;
+
+  }
+
+  #barra_livros{
+
+    flex: 2;
+    min-width: 300px;
+    padding: 2rem;
+    padding-left:10px;
+    flex: 2;
+    min-width: 300px;
+    padding: 2rem;
+    padding-left:10px;
+  }
+
+  #bloco{
+   position: absolute;
+   left: 355px;
+   top: 250px;
+
+  }
+
+  @media (max-width: 1024px) {
+    .nav-links {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      padding: 2rem 1rem;
+    }
+  
+    .grid-produtos {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logo {
+      font-size: 1.4rem;
+    }
+  
+    .nav-links {
+      font-size: 0.9rem;
+    }
+  }
+
+  #logo{
+   font-size: xx-small;
+
+  }
+  .container img {
+    max-width: 100%;  
+    height: auto;     
+  }
+  .container {
+    width: 100px;      
+  }
+  
+  
